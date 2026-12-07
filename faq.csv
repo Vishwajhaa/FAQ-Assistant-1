@@ -1,0 +1,51 @@
+faq_id,category,question,answer,last_updated
+FAQ001,Admissions,How can I apply for admission?,Apply through the institution's official admission portal and follow the instructions provided there.,2026-12-07
+FAQ002,Admissions,What documents are required for admission?,"Applicants may need academic certificates, proof of identity, photographs, and any documents listed in the official admission notice.",2026-12-07
+FAQ003,Admissions,Where can I find the admission application form?,The application form is available through the institution's official admission portal when applications are open.,2026-12-07
+FAQ004,Admissions,How can I check my admission status?,Check your application status by signing in to the official admission portal.,2026-12-07
+FAQ005,Admissions,Can I edit my application after submission?,Contact the admissions office to ask whether corrections can be made after submission.,2026-12-07
+FAQ006,Admissions,Who should I contact for admission questions?,Contact the admissions office using the contact details published on the institution's official website.,2026-12-07
+FAQ007,Admissions,Are late applications accepted?,Late application rules are announced by the admissions office. Please check the current admission notice.,2026-12-07
+FAQ008,Admissions,How do I cancel my admission application?,Contact the admissions office and follow its application cancellation procedure.,2026-12-07
+FAQ009,Admissions,Is there an entrance examination for admission?,"Entrance examination requirements, if any, are specified in the official admission notice.",2026-12-07
+FAQ010,Admissions,Where can I find course eligibility requirements?,Course eligibility requirements are published in the official prospectus or admission portal.,2026-12-07
+FAQ011,Fees,How can I pay my tuition fees?,Use the payment methods and instructions provided in the institution's official fee portal.,2026-12-07
+FAQ012,Fees,Where can I see the fee structure?,The current fee structure is published by the accounts office or on the institution's official website.,2026-12-07
+FAQ013,Fees,Can I pay fees in instalments?,Please contact the accounts office to confirm whether instalment payments are permitted.,2026-12-07
+FAQ014,Fees,How can I download my fee receipt?,Sign in to the fee portal and use its receipt or payment history option.,2026-12-07
+FAQ015,Fees,What should I do if my online fee payment fails?,Check your bank transaction status and contact the accounts office with the transaction reference if needed.,2026-12-07
+FAQ016,Fees,Who can answer questions about fee refunds?,Contact the accounts office for the applicable fee refund policy and procedure.,2026-12-07
+FAQ017,Fees,Are examination fees included in tuition fees?,Check the published fee structure or ask the accounts office whether examination fees are separate.,2026-12-07
+FAQ018,Fees,How do I correct an error on my fee receipt?,Contact the accounts office and provide your receipt and payment details.,2026-12-07
+FAQ019,Scholarships,How can I apply for a scholarship?,Review the scholarship announcement and submit the application and documents requested by the scholarship office.,2026-12-07
+FAQ020,Scholarships,Where can I find scholarship eligibility criteria?,Scholarship eligibility criteria are published in the relevant scholarship notice.,2026-12-07
+FAQ021,Scholarships,How can I check my scholarship application status?,Contact the scholarship office or use the status facility specified in the scholarship notice.,2026-12-07
+FAQ022,Scholarships,Whom should I contact about scholarship payments?,Contact the scholarship office for updates about scholarship disbursement.,2026-12-07
+FAQ023,Hostel,Does the institution provide hostel facilities?,Hostel availability and eligibility details can be confirmed with the hostel office.,2026-12-07
+FAQ024,Hostel,How can I apply for hostel accommodation?,Obtain the hostel application procedure from the hostel office and submit the required form.,2026-12-07
+FAQ025,Hostel,Are hostel rooms allotted automatically?,Room allotment is handled by the hostel office according to its allocation procedure.,2026-12-07
+FAQ026,Hostel,Whom should I contact for hostel maintenance issues?,Report hostel maintenance issues to the hostel warden or hostel office.,2026-12-07
+FAQ027,Hostel,Can visitors enter the hostel?,Visitor access is governed by hostel rules. Check with the hostel office for the current policy.,2026-12-07
+FAQ028,Exams,Where can I find the examination timetable?,The examination timetable is published through the official student portal or examination office notice board.,2026-12-07
+FAQ029,Exams,How can I download my hall ticket?,Sign in to the examination portal and follow the hall ticket download instructions.,2026-12-07
+FAQ030,Exams,What should I do if my hall ticket has an error?,Contact the examination office immediately and provide the details of the error.,2026-12-07
+FAQ031,Exams,When will examination results be published?,Result publication dates are announced by the examination office.,2026-12-07
+FAQ032,Exams,How can I apply for revaluation?,Follow the revaluation procedure and deadlines announced by the examination office.,2026-12-07
+FAQ033,Exams,What happens if I miss an examination?,Contact the examination office to understand the applicable absence and supplementary examination rules.,2026-12-07
+FAQ034,Exams,Where can I find examination regulations?,Examination regulations are available from the examination office or official student portal.,2026-12-07
+FAQ035,Attendance,How can I check my attendance?,Check your attendance through the student portal or ask the relevant department office.,2026-12-07
+FAQ036,Attendance,What is the minimum attendance requirement?,Refer to the institution's current attendance policy or contact your department office.,2026-12-07
+FAQ037,Attendance,Whom should I contact if attendance is marked incorrectly?,Contact the faculty member or department office and provide supporting details.,2026-12-07
+FAQ038,Attendance,How can I apply for attendance leave?,Follow your department's leave application procedure and submit the required supporting documents.,2026-12-07
+FAQ039,Placements,How can I register for campus placements?,Follow the placement cell's registration announcement and complete the required registration process.,2026-12-07
+FAQ040,Placements,Where can I find placement schedules?,Placement schedules and announcements are shared by the placement cell through its official communication channels.,2026-12-07
+FAQ041,Placements,Whom should I contact for placement training?,Contact the placement cell for information about training and preparation activities.,2026-12-07
+FAQ042,Placements,Are all students eligible for campus placements?,Eligibility conditions are defined by the placement cell and may vary by recruiter.,2026-12-07
+FAQ043,Placements,How can I update my resume for placement activities?,Follow the resume submission instructions provided by the placement cell.,2026-12-07
+FAQ044,Library,What are the library opening hours?,Check the latest library notice or contact the library desk for current opening hours.,2026-12-07
+FAQ045,Library,How can I borrow a library book?,Use your library membership and follow the borrowing procedure at the library desk.,2026-12-07
+FAQ046,Library,How can I renew a borrowed book?,"Request a renewal through the library system or library desk, subject to library rules.",2026-12-07
+FAQ047,Library,What should I do if I lose a library book?,Report the loss to the library staff and follow the replacement or compensation procedure.,2026-12-07
+FAQ048,Transport,Does the institution provide bus transportation?,Contact the transport office to confirm available routes and transport facilities.,2026-12-07
+FAQ049,Transport,How can I apply for a bus pass?,Obtain the bus pass application procedure from the transport office.,2026-12-07
+FAQ050,Transport,Where can I find bus route details?,Bus routes and timings are provided by the transport office through its official notices.,2026-12-07
